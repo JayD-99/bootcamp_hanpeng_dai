@@ -1,0 +1,5 @@
+metric,value,model
+Accuracy,0.6666666666666666,Logistic regression
+Precision,1.0,Logistic regression
+Recall,0.5,Logistic regression
+F1,0.6666666666666666,Logistic regression
