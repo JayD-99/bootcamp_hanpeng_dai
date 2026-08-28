@@ -53,3 +53,7 @@ Configuration is environment driven. Copy `.env.example` to `.env` only if local
 The committed file `data/raw/aapl_market_data.csv` is a frozen Yahoo Finance daily OHLCV snapshot covering AAPL from 2026-07-20 through 2026-08-19. Keeping the snapshot makes every final-project run deterministic. `src/ingestion.py` can optionally refresh the file from the public chart endpoint, but the cumulative notebook uses the frozen snapshot by default.
 
 Raw observations remain unchanged in `data/raw/`. Reproducible outputs are written to `data/processed/` as CSV for portability and Parquet for typed, compact reloads. Paths come from `src/config.py` and can be overridden with `PROJECT_DATA_DIR`; no code requires a user-specific absolute path.
+
+## Analysis and feature assumptions
+
+Outliers are flagged rather than automatically deleted. The project compares observed returns with largest-move exclusion and winsorization, then communicates how much the conclusion changes. Feature definitions and their leakage controls are documented in `docs/feature_definitions.md`; outlier treatment and risk are documented in `docs/outliers.md`.
