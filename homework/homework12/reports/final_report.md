@@ -1,7 +1,9 @@
 # AAPL Prototype: Evidence and Delivery Recommendation
 
-**Prepared by:** Hanpeng Dai  
-**Audience:** nontechnical project reviewer  
+**Prepared by:** Hanpeng Dai
+
+**Audience:** nontechnical project reviewer
+
 **Evidence window:** 2026-07-20 to 2026-08-19 (23 market observations)
 
 ## Executive summary
