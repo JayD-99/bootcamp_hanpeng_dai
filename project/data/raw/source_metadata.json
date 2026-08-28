@@ -1,0 +1,12 @@
+{
+  "dataset": "AAPL daily OHLCV snapshot",
+  "symbol": "AAPL",
+  "source": "Yahoo Finance chart endpoint",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL",
+  "coverage_start": "2026-07-20",
+  "coverage_end": "2026-08-19",
+  "rows": 23,
+  "interval": "1d",
+  "snapshot_note": "Frozen course snapshot retained so the final project runs without a live network dependency. src/ingestion.py supports an optional refresh."
+}
+
