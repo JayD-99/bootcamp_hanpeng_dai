@@ -1,0 +1,3 @@
+model,test_R2,test_RMSE
+Straight-line baseline,0.2044846846416687,23.953472207904415
+Linear model with feature squared,0.19909206221551723,24.03452272987174
