@@ -1,0 +1,2 @@
+estimate,ci_low,ci_high,test_rows,bootstrap_resamples
+0.6666666666666666,0.3333333333333333,1.0,6,1000

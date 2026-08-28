@@ -57,3 +57,7 @@ Raw observations remain unchanged in `data/raw/`. Reproducible outputs are writt
 ## Analysis and feature assumptions
 
 Outliers are flagged rather than automatically deleted. The project compares observed returns with largest-move exclusion and winsorization, then communicates how much the conclusion changes. Feature definitions and their leakage controls are documented in `docs/feature_definitions.md`; outlier treatment and risk are documented in `docs/outliers.md`.
+
+## Modeling and delivery
+
+The chosen track is time-aware binary classification. A `StandardScaler` and logistic regression are contained in one sklearn `Pipeline`; the earliest 70% of model-ready rows train it and the latest 30% test it without shuffling. `src/evaluation.py` adds bootstrap uncertainty, decision-threshold scenarios, and volatility-regime diagnostics. The stakeholder-ready result is `reports/stakeholder_report.md`.

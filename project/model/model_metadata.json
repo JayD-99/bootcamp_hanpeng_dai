@@ -1,0 +1,28 @@
+{
+  "model_version": "1.0",
+  "symbol": "AAPL",
+  "feature_names": [
+    "return_lag1",
+    "rolling_mean_3",
+    "rolling_std_3",
+    "momentum_3"
+  ],
+  "target": "next observed return is positive",
+  "threshold": 0.5,
+  "training_rows": 12,
+  "test_rows": 6,
+  "training_period": [
+    "2026-07-24 13:30:00",
+    "2026-08-10 13:30:00"
+  ],
+  "test_period": [
+    "2026-08-11 13:30:00",
+    "2026-08-18 13:30:00"
+  ],
+  "metrics": {
+    "Accuracy": 0.6666666666666666,
+    "Precision": 1.0,
+    "Recall": 0.5,
+    "F1": 0.6666666666666666
+  }
+}
