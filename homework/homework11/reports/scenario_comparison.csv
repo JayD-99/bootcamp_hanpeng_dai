@@ -1,0 +1,4 @@
+scenario,test_RMSE,training_rows
+Baseline linear,24.473333004068213,150
+Squared feature,24.486341783257426,150
+IQR-filtered training,24.628607432217308,143
