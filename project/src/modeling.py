@@ -98,5 +98,6 @@ def predict_direction(model, features, threshold: float = 0.50) -> dict[str, flo
         raise ValueError(f"features must contain exactly {len(FEATURE_COLUMNS)} values")
     if not np.isfinite(values).all():
         raise ValueError("all features must be finite numbers")
-    probability = float(model.predict_proba(values.reshape(1, -1))[0, 1])
+    feature_frame = pd.DataFrame([values], columns=FEATURE_COLUMNS)
+    probability = float(model.predict_proba(feature_frame)[0, 1])
     return {"prediction": int(probability >= threshold), "probability_up": probability}
