@@ -5,7 +5,7 @@ Course repository for Hanpeng Dai's FRE 5040 homework and cumulative project wor
 ## Repository Structure
 
 - `homework/` contains one self-contained submission folder for each course stage.
-- `project/` will contain the cumulative course project beginning in Stage 02.
+- `project/` contains the complete cumulative Stage 01–16 AAPL direction research project.
 - `class_materials/` stores instructor-provided handouts and starter files locally. It is excluded from GitHub.
 
 ## Homework Rules
@@ -26,6 +26,10 @@ Course repository for Hanpeng Dai's FRE 5040 homework and cumulative project wor
 - The full project scaffold is created in Stage 02.
 - The project uses one cumulative pipeline notebook beginning in Stage 04.
 - Real secrets belong only in `.env`; `.env` is never committed.
+
+## Project Status
+
+The cumulative project is complete through Stage 16. Its main entry point is `project/notebooks/project_pipeline.ipynb`; setup, API, command-line, results, risks, and handoff instructions are documented in `project/README.md`.
 
 ## Stage 00
 
